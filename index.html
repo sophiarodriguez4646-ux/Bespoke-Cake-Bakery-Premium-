@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bespoke Bakery — Luxury Custom Cake Studio</title>
+    <meta
+      name="description"
+      content="Luxury custom cake studio crafting handcrafted celebration, wedding, floral, sweetheart, and bespoke tiered cakes for unforgettable moments."
+    />
+    <meta property="og:title" content="Bespoke Bakery — Luxury Custom Cake Studio" />
+    <meta
+      property="og:description"
+      content="Thoughtfully designed, handcrafted cakes that turn your most meaningful moments into unforgettable celebrations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#FFF9F6] text-[#573A38] antialiased selection:bg-[#F3D4D5] selection:text-[#76152D]">
+    <div id="root"></div>
+
+    <!-- Static form definitions required for Netlify Forms build-time detection in React SPA -->
+    <form
+      name="studio-contact"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="studio-contact" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="fullName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="subject" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <form
+      name="cake-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      enctype="multipart/form-data"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="cake-enquiry" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="fullName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="occasion" />
+      <input type="date" name="eventDate" />
+      <input type="number" name="servings" />
+      <input type="text" name="cakeFlavour" />
+      <input type="text" name="fillingPreference" />
+      <input type="text" name="frostingPreference" />
+      <input type="text" name="colourPalette" />
+      <input type="text" name="cakeStyle" />
+      <input type="text" name="tierCount" />
+      <input type="text" name="budgetRange" />
+      <textarea name="designRequirements"></textarea>
+      <input type="file" name="referenceImage" />
+    </form>
+
+    <form
+      name="wedding-consultation"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="wedding-consultation" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="fullName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="date" name="weddingDate" />
+      <input type="text" name="weddingVenue" />
+      <input type="number" name="guestCount" />
+      <input type="text" name="cakeStyle" />
+      <input type="text" name="tierCount" />
+      <input type="text" name="preferredFlavours" />
+      <textarea name="designInspiration"></textarea>
+      <input type="text" name="consultationMethod" />
+    </form>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

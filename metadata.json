@@ -1,0 +1,8 @@
+{
+  "name": " Bespoke Bakery - Premium ",
+  "description": "Luxury custom cake studio crafting handcrafted celebration, floral, and bespoke tiered cakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
